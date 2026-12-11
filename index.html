@@ -43,10 +43,32 @@
     a { color: var(--blue); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
+    /* ── Topbar ───────────────────────────────────────────────────── */
+    #topbar {
+      position: sticky;
+      top: 0;
+      z-index: 101;
+      background: #f59e0b;
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: .01em;
+      color: #1a1836;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    #topbar a { color: #1a1836; text-decoration: underline; }
+    #topbar a:hover { color: #3b2d8f; }
+    #topbar .tb-arrow { font-size: 16px; vertical-align: middle; }
+
     /* ── Nav ──────────────────────────────────────────────────────── */
     nav {
       position: sticky;
-      top: 0;
+      top: 44px;
       z-index: 100;
       background: var(--navy);
       height: var(--nav-h);
@@ -672,6 +694,13 @@
   <script src="assets/analytics.js" defer></script>
 </head>
 <body>
+
+<div id="topbar">
+  <i class="bi bi-file-earmark-text"></i>
+  <a href="https://docs.google.com/document/d/17TRYcIM7KCYMAxG7XTOuKGx-bK0IArg7sp7v4rT8-jc/edit?tab=t.0" target="_blank" rel="noopener">Instructions for Participating</a>
+  <span class="tb-arrow">&#8594;</span>
+  <span style="font-weight:500;opacity:.75;">Full participant guide &amp; technical specification</span>
+</div>
 
 <!-- ── Navigation ──────────────────────────────────────────────────── -->
 <nav>
