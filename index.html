@@ -43,32 +43,38 @@
     a { color: var(--blue); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    /* ── Topbar ───────────────────────────────────────────────────── */
-    #topbar {
-      position: sticky;
-      top: 0;
-      z-index: 101;
-      background: #f59e0b;
-      text-align: center;
-      padding: 10px 20px;
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: .01em;
-      color: #1a1836;
+    /* ── Guide banner ─────────────────────────────────────────────── */
+    .guide-banner {
+      background: #fffbeb;
+      border: 2px solid #f59e0b;
+      border-radius: 12px;
+      padding: 1rem 1.4rem;
+      margin-bottom: 2rem;
       display: flex;
       align-items: center;
-      justify-content: center;
-      gap: 10px;
+      gap: 1rem;
       flex-wrap: wrap;
     }
-    #topbar a { color: #1a1836; text-decoration: underline; }
-    #topbar a:hover { color: #3b2d8f; }
-    #topbar .tb-arrow { font-size: 16px; vertical-align: middle; }
+    .guide-banner i { font-size: 1.5rem; color: #f59e0b; flex-shrink: 0; }
+    .guide-banner .gb-text { flex: 1; min-width: 200px; }
+    .guide-banner .gb-text strong { display: block; font-size: 1rem; color: var(--navy); }
+    .guide-banner .gb-text span { font-size: .875rem; color: var(--gray-4); }
+    .guide-banner a.gb-btn {
+      background: #f59e0b;
+      color: #1a1836;
+      font-weight: 700;
+      padding: .5rem 1.1rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-size: .9rem;
+    }
+    .guide-banner a.gb-btn:hover { background: #fbbf24; text-decoration: none; }
 
     /* ── Nav ──────────────────────────────────────────────────────── */
     nav {
       position: sticky;
-      top: 44px;
+      top: 0;
       z-index: 100;
       background: var(--navy);
       height: var(--nav-h);
@@ -695,13 +701,6 @@
 </head>
 <body>
 
-<div id="topbar">
-  <i class="bi bi-file-earmark-text"></i>
-  <a href="https://docs.google.com/document/d/17TRYcIM7KCYMAxG7XTOuKGx-bK0IArg7sp7v4rT8-jc/edit?tab=t.0" target="_blank" rel="noopener">Instructions for Participating</a>
-  <span class="tb-arrow">&#8594;</span>
-  <span style="font-weight:500;opacity:.75;">Full participant guide &amp; technical specification</span>
-</div>
-
 <!-- ── Navigation ──────────────────────────────────────────────────── -->
 <nav>
   <span class="nav-brand">BabyVLM Challenge</span>
@@ -733,6 +732,16 @@
 
 <!-- ── Main content ────────────────────────────────────────────────── -->
 <div class="page">
+
+  <!-- Participant guide banner -->
+  <div class="guide-banner">
+    <i class="bi bi-file-earmark-text"></i>
+    <div class="gb-text">
+      <strong>Instructions for Participating</strong>
+      <span>Full participant guide &amp; technical specification</span>
+    </div>
+    <a class="gb-btn" href="https://docs.google.com/document/d/17TRYcIM7KCYMAxG7XTOuKGx-bK0IArg7sp7v4rT8-jc/edit?tab=t.0" target="_blank" rel="noopener">Read the Guide &#8594;</a>
+  </div>
 
   <!-- Overview -->
   <section id="overview">
