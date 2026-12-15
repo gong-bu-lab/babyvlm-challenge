@@ -767,29 +767,32 @@
     <div class="section-label">About</div>
     <h2>Overview</h2>
     <p>
-      The Unified BabyVLM Challenge is a shared task run in partnership with the <a href="https://babylm.github.io/index.html" target="_blank" rel="noopener">BabyLM Challenge</a>, focused on
-      developmentally plausible, sample-efficient vision-language modeling. Participants work with new
-      datasets and evaluations purpose-built for small vision-language models trained on limited data.
+      The Unified BabyVLM Challenge invites researchers to build vision-language models that learn like children — from longitudinal, egocentric audiovisual data recorded from infants' and adults' perspectives. Models are evaluated on a unified battery of cognitive tasks adapted from developmental psychology, measuring lexical, grammatical, and visual grounding.
     </p>
     <p>
-      The challenge will be introduced at the <a href="https://babyvlm.github.io/" target="_blank" rel="noopener">BabyVLM workshop</a> with a tutorial. No prior BabyLM experience is needed to participate.
+      Choose one of four tracks based on your data source (infant vs. adult egocentric) and format (preprocessed vs. raw). No prior <a href="https://babylm.github.io/index.html" target="_blank" rel="noopener">BabyLM</a> experience needed. The challenge kicks off at the <a href="https://babyvlm.github.io/" target="_blank" rel="noopener">BabyVLM workshop</a> at NeurIPS 2026.
     </p>
 
     <div class="overview-grid">
       <div class="overview-card">
         <div class="card-icon">🎬</div>
-        <h3>Pretraining</h3>
-        <p>Pretrain on a compact dataset of egocentric audiovisual streams, provided below.</p>
+        <h3>4 Tracks</h3>
+        <p>Infant egocentric (SAYCam + BabyView) or adult egocentric video — preprocessed or raw.</p>
       </div>
       <div class="overview-card">
         <div class="card-icon">🧠</div>
-        <h3>Task</h3>
-        <p>Report scores on the 10 subtasks of the DevCV Toolbox.</p>
+        <h3>13 Tasks</h3>
+        <p>Lexical, grammatical, and visual cognition tasks from EgoBabyVLM and the DevCV Toolbox.</p>
+      </div>
+      <div class="overview-card">
+        <div class="card-icon">🏆</div>
+        <h3>Leaderboard</h3>
+        <p>Submit your model checkpoint and see how it ranks against all teams in real time.</p>
       </div>
       <div class="overview-card">
         <div class="card-icon">📅</div>
         <h3>Deadline</h3>
-        <p>Coming soon!</p>
+        <p>Coming soon — announced at NeurIPS 2026.</p>
       </div>
     </div>
   </section>
@@ -836,32 +839,38 @@
       <div class="step">
         <div class="step-num"></div>
         <div class="step-body">
-          <h3>Download the training data</h3>
-          <p>
-            Download the training data from the
-            <a href="#pretraining">Pretraining</a> section below, and pretrain your vision-language model.
-          </p>
+          <h3>Pick a track</h3>
+          <p>Choose one of four tracks — infant egocentric (Tracks 1 &amp; 2, requires <a href="https://databrary.org/" target="_blank" rel="noopener">Databrary</a> access) or adult egocentric (Tracks 3 &amp; 4). Full track details are in the <a href="https://docs.google.com/document/d/17TRYcIM7KCYMAxG7XTOuKGx-bK0IArg7sp7v4rT8-jc/edit?tab=t.0" target="_blank" rel="noopener">participant guide</a>.</p>
         </div>
       </div>
 
       <div class="step">
         <div class="step-num"></div>
         <div class="step-body">
-          <h3>(Optional) Instruction Fine-tuning</h3>
-          <p>
-            If feasible, download the train split from the
-            <a href="#task">Evaluation</a> section below, and finetune your model on the specific task formats.
-          </p>
+          <h3>Download &amp; pretrain</h3>
+          <p>Download pretraining data via our <a href="https://github.com/ShawnKing98/BabyVLM-dataset-downloader" target="_blank" rel="noopener">dataset downloader</a>. Pretrain your model <strong>from scratch</strong> using our <a href="https://github.com/ShawnKing98/BabyLLaVA-V2" target="_blank" rel="noopener">baseline code</a> or your own.</p>
         </div>
       </div>
 
       <div class="step">
         <div class="step-num"></div>
         <div class="step-body">
-          <h3>Submit your model on Hugging Face
-          <p>
-            Follow the link below for further submission instructions.<br><br>
-            <a href="https://huggingface.co/BabyVLM?message=You+successfully+joined+organization+BabyVLM" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.5rem;background:#fff7ed;border:1px solid #fdba74;border-radius:8px;padding:.45rem .9rem;font-weight:600;color:#92400e;font-size:.9rem;">
+          <h3>Instruction-tune</h3>
+          <p>Download the instruction-tuning and validation data from the <a href="#task">Task</a> section. Fine-tune your pretrained model, then push the checkpoint to a public Hugging Face repo.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <h3>Submit to the leaderboard</h3>
+          <p>Submit your HuggingFace repo ID and we evaluate it on the private test set. One submission per account per hour.</p>
+          <p style="margin-top:.75rem;">
+            <a href="https://babyvlm-leaderboard-692758269441.us-central1.run.app/#leaderboard" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.5rem;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:.45rem .9rem;font-weight:600;color:#1d4ed8;font-size:.9rem;">
+              🏆 Submit to Leaderboard
+            </a>
+            &nbsp;
+            <a href="https://huggingface.co/BabyVLM" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.5rem;background:#fff7ed;border:1px solid #fdba74;border-radius:8px;padding:.45rem .9rem;font-weight:600;color:#92400e;font-size:.9rem;">
               <span style="font-size:1.2rem;line-height:1;">🤗</span> BabyVLM on Hugging Face
             </a>
           </p>
@@ -874,10 +883,11 @@
   <section id="pretraining">
     <div class="section-label">Training Data</div>
     <h2>Pretraining</h2>
-    <p>Pretrain on egocentric video streams from two sources — raw frames and clips paired with caregiver utterances. Browse sample items below.</p>
+    <p>Pretrain on egocentric video streams from infants (SAYCam + BabyView) or adults (Tracks 3 &amp; 4). Data comes in three formats: single image–caption pairs, short video clips with captions, and multi-turn image–utterance sequences. Browse samples below.</p>
 
     <div class="dataset-meta" style="flex-direction:column;align-items:flex-start;">
-      <span class="meta-pill">📦 Access the full dataset — link coming soon</span>
+      <a href="https://github.com/ShawnKing98/BabyVLM-dataset-downloader" target="_blank" rel="noopener" class="meta-pill" style="text-decoration:none;">📦 Dataset downloader — GitHub</a>
+      <a href="https://github.com/ShawnKing98/BabyLLaVA-V2" target="_blank" rel="noopener" class="meta-pill" style="text-decoration:none;">⚙️ Baseline pretraining code — BabyLLaVA-V2</a>
       <a href="https://shawnking98.github.io/BabyVLM-v2/" target="_blank" rel="noopener" class="meta-pill" style="text-decoration:none;background:#f0fdf4;border-color:#6ee7b7;color:#065f46;">📄 Complete methodology — BabyVLM-V2</a>
     </div>
 
@@ -890,7 +900,9 @@
         </div>
         <div class="dx-ds-desc">Longitudinal infant head&#8209;cam footage paired with caregiver speech.</div>
         <div class="dx-ds-stats">
-          <span class="dx-ds-stat"><b>3</b>formats</span>
+          <span class="dx-ds-stat"><b>661k</b>image pairs</span>
+          <span class="dx-ds-stat"><b>59k</b>video clips</span>
+          <span class="dx-ds-stat"><b>162k</b>multi-turn</span>
         </div>
       </div>
       <div class="dx-ds" data-source="babyview" tabindex="0" role="tab" aria-selected="false">
@@ -900,7 +912,9 @@
         </div>
         <div class="dx-ds-desc">A second longitudinal infant head&#8209;cam corpus, alongside SAYCam.</div>
         <div class="dx-ds-stats">
-          <span class="dx-ds-stat"><b>3</b>formats</span>
+          <span class="dx-ds-stat"><b>1.18M</b>image pairs</span>
+          <span class="dx-ds-stat"><b>64k</b>video clips</span>
+          <span class="dx-ds-stat"><b>197k</b>multi-turn</span>
         </div>
       </div>
     </div>
@@ -925,15 +939,13 @@
     <div class="section-label">Benchmark</div>
     <h2>Task</h2>
     <p>
-      Our shared task is the <strong>DevCV Toolbox</strong>, modeled directly after a subset of the tasks in the
-      <a href="https://nihbabytoolbox.org" target="_blank" rel="noopener">NIH Baby Toolbox</a>.
-      The DevCV Toolbox consists of 10 subtasks, each created from four data sources:
-      original Toolbox tasks (NIH), SAYCam, BabyView, and Ego4D.
+      Models are evaluated as <strong>generalists</strong> across a unified benchmark of 13 tasks drawn from two suites: <a href="https://arxiv.org/abs/2605.19130" target="_blank" rel="noopener">EgoBabyVLM</a> (lexical, grammatical, and NLP tasks) and the <strong>DevCV Toolbox</strong> (visual cognition tasks modeled after the <a href="https://nihbabytoolbox.org" target="_blank" rel="noopener">NIH Baby Toolbox</a>). There is no task-specific fine-tuning — one model, all tasks.
     </p>
 
     <div class="dataset-meta" style="flex-direction:column;align-items:flex-start;">
-      <span class="meta-pill">📦 Access the full dataset — link coming soon</span>
-      <a href="https://shawnking98.github.io/BabyVLM-v2/" target="_blank" rel="noopener" class="meta-pill" style="text-decoration:none;background:#f0fdf4;border-color:#6ee7b7;color:#065f46;">📄 Complete methodology — BabyVLM-V2</a>
+      <a href="https://github.com/ShawnKing98/BabyVLM-dataset-downloader" target="_blank" rel="noopener" class="meta-pill" style="text-decoration:none;">📦 DevEgo instruction-tuning data — dataset downloader</a>
+      <a href="https://huggingface.co/datasets/wsashawn/devcv_toolbox_ego4d" target="_blank" rel="noopener" class="meta-pill" style="text-decoration:none;">📦 Ego4D instruction-tuning data — Hugging Face</a>
+      <a href="https://github.com/ShawnKing98/DevCV-Toolbox" target="_blank" rel="noopener" class="meta-pill" style="text-decoration:none;background:#f0fdf4;border-color:#6ee7b7;color:#065f46;">⚙️ Evaluation code — DevCV-Toolbox</a>
     </div>
 
     <div class="dx-eyebrow dx-eyebrow-lg">Sources &amp; Their Role</div>
@@ -1066,6 +1078,18 @@
           <p>Email us at <a href="mailto:wsashawn@bu.edu">wsashawn@bu.edu</a>, <a href="mailto:wqwang@bu.edu">wqwang@bu.edu</a>, <a href="mailto:maxwh@bu.edu">maxwh@bu.edu</a>, or <a href="mailto:bgong@bu.edu">bgong@bu.edu</a>.</p>
         </div>
       </details>
+      <details>
+        <summary>Which track should I choose?</summary>
+        <div class="faq-body">
+          <p>Tracks 1 &amp; 2 use infant egocentric data (SAYCam + BabyView) and require a <a href="https://databrary.org/" target="_blank" rel="noopener">Databrary</a> account. Tracks 3 &amp; 4 use adult egocentric video and have no special access requirements. Within each data source, Track 1/3 provides preprocessed image–caption pairs; Track 2/4 gives you raw video and transcripts to process yourself. See the <a href="https://docs.google.com/document/d/17TRYcIM7KCYMAxG7XTOuKGx-bK0IArg7sp7v4rT8-jc/edit?tab=t.0" target="_blank" rel="noopener">participant guide</a> for full details.</p>
+        </div>
+      </details>
+      <details>
+        <summary>What are the submission rules?</summary>
+        <div class="faq-body">
+          <p>Train <strong>only</strong> on the provided training data, initializing your model from scratch. Your HuggingFace model repo must be public and load correctly before you submit. Limit of one submission per account per hour.</p>
+        </div>
+      </details>
     </div>
   </section>
 
@@ -1073,7 +1097,7 @@
 
 <!-- ── Footer ──────────────────────────────────────────────────────── -->
 <footer>
-  <p>Unified BabyVLM Challenge<!-- &mdash; [Affiliated Workshop], [Conference] [Year] --></p>
+  <p>Unified BabyVLM Challenge &mdash; BabyVLM Workshop, NeurIPS 2026</p>
   <!-- <p style="margin-top:.4rem;">
     Questions? <a href="mailto:[contact@example.com]">Contact the organizers</a>
   </p> -->
