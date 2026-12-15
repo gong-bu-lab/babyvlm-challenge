@@ -76,6 +76,35 @@
     }
     .guide-banner a.gb-btn:hover { background: #fbbf24; text-decoration: none; }
 
+    /* ── Leaderboard banner ───────────────────────────────────────── */
+    .lb-banner {
+      background: #f0fdf4;
+      border: 2px solid #16a34a;
+      border-radius: 12px;
+      padding: 1rem 1.4rem;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .lb-banner .lb-icon { font-size: 1.75rem; flex-shrink: 0; }
+    .lb-banner .lb-text { flex: 1; min-width: 200px; }
+    .lb-banner .lb-text strong { display: block; font-size: 1rem; color: #14532d; }
+    .lb-banner .lb-text span { font-size: .875rem; color: #166534; }
+    .lb-banner a.lb-btn {
+      background: #16a34a;
+      color: #fff;
+      font-weight: 700;
+      padding: .5rem 1.1rem;
+      border-radius: 8px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-size: .9rem;
+      text-decoration: none;
+    }
+    .lb-banner a.lb-btn:hover { background: #15803d; text-decoration: none; }
+
     /* ── Nav ──────────────────────────────────────────────────────── */
     nav {
       position: sticky;
@@ -730,7 +759,8 @@
   </p>
   <img src="assets/Gemini_Generated_Gif_b28ae1f260392eac.gif" alt="Want to pretrain your own VLM?" style="max-width:400px;width:88%;border-radius:18px;margin:0 auto 2rem;display:block;box-shadow:0 8px 32px rgba(0,0,0,.3);">
   <div class="hero-buttons">
-    <a href="#submission" class="btn btn-primary">Submit Results</a>
+    <a href="https://babyvlm-leaderboard-692758269441.us-central1.run.app/#leaderboard" target="_blank" rel="noopener" class="btn btn-primary">🏆 View Leaderboard</a>
+    <a href="#submission" class="btn btn-outline">Submit Results</a>
     <a href="#pretraining" class="btn btn-outline">Explore Pretraining</a>
     <a href="#task" class="btn btn-outline">Explore Task</a>
   </div>
@@ -747,6 +777,16 @@
       <span>Full participant guide &amp; technical specification</span>
     </div>
     <a class="gb-btn" href="https://docs.google.com/document/d/17TRYcIM7KCYMAxG7XTOuKGx-bK0IArg7sp7v4rT8-jc/edit?tab=t.0" target="_blank" rel="noopener">Read the Guide &#8594;</a>
+  </div>
+
+  <!-- Leaderboard banner -->
+  <div class="lb-banner">
+    <div class="lb-icon">🏆</div>
+    <div class="lb-text">
+      <strong>Live Leaderboard</strong>
+      <span>See how your model ranks against all submitted checkpoints in real time.</span>
+    </div>
+    <a class="lb-btn" href="https://babyvlm-leaderboard-692758269441.us-central1.run.app/#leaderboard" target="_blank" rel="noopener">View Leaderboard &#8594;</a>
   </div>
 
   <!-- Discord -->
