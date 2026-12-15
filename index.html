@@ -739,10 +739,9 @@
 <nav>
   <span class="nav-brand">Unified BabyVLM Challenge</span>
   <a href="#overview">Overview</a>
-  <a href="#dates">Dates</a>
-  <a href="#submission">Submission</a>
   <a href="#pretraining">Pretraining</a>
-  <a href="#task">Task</a>
+  <a href="#task">Benchmark</a>
+  <a href="#submission">Submission</a>
   <a href="#committee">Committee</a>
   <a href="#faq">FAQ</a>
 </nav>
@@ -835,88 +834,6 @@
         <h3>Deadline</h3>
         <p>Coming soon — announced at NeurIPS 2026.</p>
       </div> -->
-    </div>
-  </section>
-
-  <!-- Dates & Deadlines
-  <section id="dates">
-    <div class="section-label">Schedule</div>
-    <h2>Dates &amp; Deadlines</h2>
-    <p>All deadlines are 11:59 PM AoE (Anywhere on Earth).</p>
-
-    <div class="timeline">
-      <div class="timeline-item done">
-        <div class="timeline-date">December 2026</div>
-        <div class="timeline-title">Challenge Announced <span class="badge badge-done">Done</span></div>
-        <div class="timeline-desc">Dataset and evaluation server released at NeurIPS 2026.</div>
-      </div>
-
-      <div class="timeline-item active">
-        <div class="timeline-date">TBD</div>
-        <div class="timeline-title">Final Submission Deadline <span class="badge badge-active">Coming Soon</span></div>
-        <div class="timeline-desc">No submissions accepted after this date.</div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-date">June 2027</div>
-        <div class="timeline-title">Results Announced</div>
-        <div class="timeline-desc">Winners notified and results presented at CVPR 2027.</div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-date">June 2027</div>
-        <div class="timeline-title">Workshop &amp; Paper Presentations</div>
-        <div class="timeline-desc">Top teams present at the BabyVLM workshop at CVPR 2027.</div>
-      </div>
-    </div>
-  </section> -->
-
-  <!-- Submission Instructions -->
-  <section id="submission">
-    <div class="section-label">How to Participate</div>
-    <h2>Submission Instructions</h2>
-
-    <div class="steps">
-      <div class="step">
-        <div class="step-num"></div>
-        <div class="step-body">
-          <h3>Pick a track</h3>
-          <p>Choose one of four tracks. Full track details are in the <a href="https://docs.google.com/document/d/17TRYcIM7KCYMAxG7XTOuKGx-bK0IArg7sp7v4rT8-jc/edit?tab=t.0" target="_blank" rel="noopener">participant guide</a>.</p>
-        </div>
-      </div>
-
-      <div class="step">
-        <div class="step-num"></div>
-        <div class="step-body">
-          <h3>Download &amp; pretrain</h3>
-          <p>Download pretraining data via our provided <a href="https://github.com/ShawnKing98/BabyVLM-dataset-downloader" target="_blank" rel="noopener">dataset downloader</a>. Pretrain your model <strong>from scratch</strong> using our <a href="https://github.com/ShawnKing98/BabyLLaVA-V2" target="_blank" rel="noopener">baseline code</a> or your own.</p>
-        </div>
-      </div>
-
-      <div class="step">
-        <div class="step-num"></div>
-        <div class="step-body">
-          <h3>Instruction-tune</h3>
-          <p>Download the instruction-tuning and validation data from the <a href="#task">Task</a> section. Fine-tune your pretrained model, then push the checkpoint to a public Hugging Face repo.</p>
-        </div>
-      </div>
-
-      <div class="step">
-        <div class="step-num"></div>
-        <div class="step-body">
-          <h3>Submit to the leaderboard</h3>
-          <p>Submit your HuggingFace repo ID and we evaluate it on the private test set. Limit of 3 submissions per account per week.</p>
-          <p style="margin-top:.75rem;">
-            <a href="https://babyvlm-leaderboard-692758269441.us-central1.run.app/#leaderboard" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.5rem;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:.45rem .9rem;font-weight:600;color:#1d4ed8;font-size:.9rem;">
-              🏆 Submit to Leaderboard
-            </a>
-            &nbsp;
-            <a href="https://huggingface.co/BabyVLM" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.5rem;background:#fff7ed;border:1px solid #fdba74;border-radius:8px;padding:.45rem .9rem;font-weight:600;color:#92400e;font-size:.9rem;">
-              <span style="font-size:1.2rem;line-height:1;">🤗</span> BabyVLM on Hugging Face
-            </a>
-          </p>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -1036,6 +953,55 @@
     <div class="dx-eyebrow" style="margin-top:36px;">Samples</div>
     <div class="dx-grid-bleed">
       <div id="dxGrid" class="dx-grid"></div>
+    </div>
+  </section>
+
+  <!-- Submission Instructions -->
+  <section id="submission">
+    <div class="section-label">How to Participate</div>
+    <h2>Submission Instructions</h2>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <h3>Pick a track</h3>
+          <p>Choose one of four tracks. Full track details are in the <a href="https://docs.google.com/document/d/17TRYcIM7KCYMAxG7XTOuKGx-bK0IArg7sp7v4rT8-jc/edit?tab=t.0" target="_blank" rel="noopener">participant guide</a>.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <h3>Download &amp; pretrain</h3>
+          <p>Download pretraining data via our provided <a href="https://github.com/ShawnKing98/BabyVLM-dataset-downloader" target="_blank" rel="noopener">dataset downloader</a>. Pretrain your model <strong>from scratch</strong> using our <a href="https://github.com/ShawnKing98/BabyLLaVA-V2" target="_blank" rel="noopener">baseline code</a> or your own.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <h3>Instruction-tune</h3>
+          <p>Download the instruction-tuning and validation data from the <a href="#task">Benchmark Data Viewer</a> section. Fine-tune your pretrained model, then push the checkpoint to a public Hugging Face repo.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num"></div>
+        <div class="step-body">
+          <h3>Submit to the leaderboard</h3>
+          <p>Submit your HuggingFace repo ID and we evaluate it on the private test set. Limit of 3 submissions per account per week.</p>
+          <p style="margin-top:.75rem;">
+            <a href="https://babyvlm-leaderboard-692758269441.us-central1.run.app/#leaderboard" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.5rem;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:.45rem .9rem;font-weight:600;color:#1d4ed8;font-size:.9rem;">
+              🏆 Submit to Leaderboard
+            </a>
+            &nbsp;
+            <a href="https://huggingface.co/BabyVLM" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.5rem;background:#fff7ed;border:1px solid #fdba74;border-radius:8px;padding:.45rem .9rem;font-weight:600;color:#92400e;font-size:.9rem;">
+              <span style="font-size:1.2rem;line-height:1;">🤗</span> BabyVLM on Hugging Face
+            </a>
+          </p>
+        </div>
+      </div>
     </div>
   </section>
 
