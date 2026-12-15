@@ -43,67 +43,69 @@
     a { color: var(--blue); text-decoration: none; }
     a:hover { text-decoration: underline; }
 
-    /* ── Guide banner ─────────────────────────────────────────────── */
-    .guide-banner {
-      background: #fffbeb;
-      border: 2px solid #f59e0b;
-      border-radius: 12px;
-      padding: 1rem 1.4rem;
-      margin-top: 2rem;
-      margin-bottom: 2rem;
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      flex-wrap: wrap;
+    /* ── Sticky banner stack ──────────────────────────────────────── */
+    .banner-stack {
       position: sticky;
       top: calc(var(--nav-h) + 12px);
       z-index: 90;
-      box-shadow: 0 4px 16px rgba(245,158,11,.18);
-    }
-    .guide-banner i { font-size: 1.5rem; color: #f59e0b; flex-shrink: 0; }
-    .guide-banner .gb-text { flex: 1; min-width: 200px; }
-    .guide-banner .gb-text strong { display: block; font-size: 1rem; color: var(--navy); }
-    .guide-banner .gb-text span { font-size: .875rem; color: var(--gray-4); }
-    .guide-banner a.gb-btn {
-      background: #f59e0b;
-      color: #1a1836;
-      font-weight: 700;
-      padding: .5rem 1.1rem;
-      border-radius: 8px;
-      white-space: nowrap;
-      flex-shrink: 0;
-      font-size: .9rem;
-    }
-    .guide-banner a.gb-btn:hover { background: #fbbf24; text-decoration: none; }
-
-    /* ── Leaderboard banner ───────────────────────────────────────── */
-    .lb-banner {
-      background: #f0fdf4;
-      border: 2px solid #16a34a;
-      border-radius: 12px;
-      padding: 1rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      gap: .6rem;
+      margin-top: 2rem;
       margin-bottom: 2rem;
+    }
+
+    /* Shared pill layout */
+    .guide-banner, .lb-banner, .dc-banner {
+      border-radius: 12px;
+      padding: .9rem 1.4rem;
       display: flex;
       align-items: center;
       gap: 1rem;
       flex-wrap: wrap;
     }
-    .lb-banner .lb-icon { font-size: 1.75rem; flex-shrink: 0; }
-    .lb-banner .lb-text { flex: 1; min-width: 200px; }
-    .lb-banner .lb-text strong { display: block; font-size: 1rem; color: #14532d; }
-    .lb-banner .lb-text span { font-size: .875rem; color: #166534; }
-    .lb-banner a.lb-btn {
-      background: #16a34a;
-      color: #fff;
+    .guide-banner i, .dc-banner i { font-size: 1.4rem; flex-shrink: 0; }
+    .lb-banner .lb-icon { font-size: 1.4rem; flex-shrink: 0; line-height: 1; }
+
+    /* Shared text block */
+    .gb-text, .lb-text, .dc-text { flex: 1; min-width: 180px; }
+    .gb-text strong, .lb-text strong, .dc-text strong { display: block; font-size: .95rem; }
+    .gb-text span, .lb-text span, .dc-text span { font-size: .825rem; }
+
+    /* Shared button */
+    .gb-btn, .lb-btn, .dc-btn {
       font-weight: 700;
       padding: .5rem 1.1rem;
       border-radius: 8px;
       white-space: nowrap;
       flex-shrink: 0;
-      font-size: .9rem;
+      font-size: .875rem;
       text-decoration: none;
+      display: inline-block;
     }
-    .lb-banner a.lb-btn:hover { background: #15803d; text-decoration: none; }
+
+    /* ── Guide banner (amber) ─────────────────────────────────────── */
+    .guide-banner { background: #fffbeb; border: 2px solid #f59e0b; }
+    .guide-banner i { color: #f59e0b; }
+    .gb-text strong { color: var(--navy); }
+    .gb-text span { color: var(--gray-4); }
+    .gb-btn { background: #f59e0b; color: #1a1836; }
+    .gb-btn:hover { background: #fbbf24; text-decoration: none; }
+
+    /* ── Leaderboard banner (green) ───────────────────────────────── */
+    .lb-banner { background: #f0fdf4; border: 2px solid #16a34a; }
+    .lb-text strong { color: #14532d; }
+    .lb-text span { color: #166534; }
+    .lb-btn { background: #16a34a; color: #fff; }
+    .lb-btn:hover { background: #15803d; text-decoration: none; }
+
+    /* ── Discord banner (indigo) ──────────────────────────────────── */
+    .dc-banner { background: #eef0fd; border: 2px solid #5865F2; }
+    .dc-banner i { color: #5865F2; }
+    .dc-text strong { color: #1e1b6b; }
+    .dc-text span { color: #3730a3; }
+    .dc-btn { background: #5865F2; color: #fff; }
+    .dc-btn:hover { background: #4752c4; text-decoration: none; }
 
     /* ── Nav ──────────────────────────────────────────────────────── */
     nav {
@@ -758,49 +760,42 @@
   </p>
   <img src="assets/Gemini_Generated_Gif_b28ae1f260392eac.gif" alt="Want to pretrain your own VLM?" style="max-width:400px;width:88%;border-radius:18px;margin:0 auto 2rem;display:block;box-shadow:0 8px 32px rgba(0,0,0,.3);">
   <div class="hero-buttons">
-    <a href="https://babyvlm-leaderboard-692758269441.us-central1.run.app/#leaderboard" target="_blank" rel="noopener" class="btn btn-primary">🏆 View Leaderboard</a>
-    <a href="#submission" class="btn btn-outline">Submit Results</a>
-    <a href="#pretraining" class="btn btn-outline">Explore Pretraining</a>
-    <a href="#task" class="btn btn-outline">Explore Task</a>
+    <a href="#submission" class="btn btn-primary">Submit Results</a>
   </div>
 </div>
 
 <!-- ── Main content ────────────────────────────────────────────────── -->
 <div class="page">
 
-  <!-- Participant guide banner -->
-  <div class="guide-banner">
-    <i class="bi bi-file-earmark-text"></i>
-    <div class="gb-text">
-      <strong>Instructions for Participating</strong>
-      <span>Full participant guide &amp; technical specification</span>
-    </div>
-    <a class="gb-btn" href="https://docs.google.com/document/d/17TRYcIM7KCYMAxG7XTOuKGx-bK0IArg7sp7v4rT8-jc/edit?tab=t.0" target="_blank" rel="noopener">Read the Guide &#8594;</a>
-  </div>
-
-  <!-- Leaderboard banner -->
-  <div class="lb-banner">
-    <div class="lb-icon">🏆</div>
-    <div class="lb-text">
-      <strong>Live Leaderboard</strong>
-      <span>See how your model ranks against all submitted checkpoints in real time.</span>
-    </div>
-    <a class="lb-btn" href="https://babyvlm-leaderboard-692758269441.us-central1.run.app/#leaderboard" target="_blank" rel="noopener">View Leaderboard &#8594;</a>
-  </div>
-
-  <!-- Discord -->
-  <section class="discord-banner">
-    <div class="inner">
-      <div class="discord-icon"><i class="bi bi-discord"></i></div>
-      <div class="discord-copy">
-        <h3>Join the BabyVLM Discord Server!</h3>
-        <p>The best way to connect with the organisers, ask questions, and stay up to date with the challenge.</p>
+  <!-- Sticky banner stack -->
+  <div class="banner-stack">
+    <div class="guide-banner">
+      <i class="bi bi-file-earmark-text"></i>
+      <div class="gb-text">
+        <strong>Instructions for Participating</strong>
+        <span>Full participant guide &amp; technical specification</span>
       </div>
-      <a class="discord-cta" href="https://discord.gg/KCy5fwXzYP" target="_blank" rel="noopener">
-        <i class="bi bi-discord"></i> Join the Discord
-      </a>
+      <a class="gb-btn" href="https://docs.google.com/document/d/17TRYcIM7KCYMAxG7XTOuKGx-bK0IArg7sp7v4rT8-jc/edit?tab=t.0" target="_blank" rel="noopener">Read the Guide &#8594;</a>
     </div>
-  </section>
+
+    <div class="lb-banner">
+      <div class="lb-icon">🏆</div>
+      <div class="lb-text">
+        <strong>Live Leaderboard</strong>
+        <span>See how your model ranks against all submitted checkpoints in real time.</span>
+      </div>
+      <a class="lb-btn" href="https://babyvlm-leaderboard-692758269441.us-central1.run.app/#leaderboard" target="_blank" rel="noopener">View Leaderboard &#8594;</a>
+    </div>
+
+    <div class="dc-banner">
+      <i class="bi bi-discord"></i>
+      <div class="dc-text">
+        <strong>Join the Discord</strong>
+        <span>Ask questions and stay up to date with the challenge.</span>
+      </div>
+      <a class="dc-btn" href="https://discord.gg/KCy5fwXzYP" target="_blank" rel="noopener">Join Discord &#8594;</a>
+    </div>
+  </div>
 
   <!-- Overview -->
   <section id="overview">
